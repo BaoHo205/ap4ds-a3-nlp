@@ -4,6 +4,7 @@
 CLAUDE.md.backup
 .claude-code/
 .claude-workspace/
+skills/
 
 # Python
 __pycache__/
@@ -69,6 +70,9 @@ count_vectors.txt
 unweighted_vectors.txt
 weighted_vectors.txt
 *.zip
+
+# Sample data / local experiments
+sample/
 
 # Assignment materials (keep private)
 *.pdf

@@ -1,0 +1,25 @@
+# Essential libraries for cosmetics review NLP analysis
+# Data handling and manipulation
+pandas>=1.5.0
+numpy>=1.24.0
+
+# Text processing and NLP
+scikit-learn>=1.3.0
+nltk>=3.8
+spacy>=3.6.0
+
+# Word embeddings (choose one or more)
+gensim>=4.3.0  # For Word2Vec, FastText
+# transformers>=4.30.0  # Uncomment if using advanced embeddings
+
+# Basic utilities
+matplotlib>=3.7.0  # For visualizations
+seaborn>=0.12.0   # For prettier plots
+jupyter>=1.0.0    # For notebook support
+
+# Text cleaning helpers
+regex>=2023.0.0   # Advanced regex support
+collections-extended>=2.0.0  # Enhanced collections
+
+# Performance helpers for large datasets
+tqdm>=4.65.0      # Progress bars for long operations

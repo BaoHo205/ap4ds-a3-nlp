@@ -2,7 +2,7 @@
 
 This repository contains a Natural Language Processing project focused on analyzing cosmetics and beauty product reviews.
 
-## Project Overview
+##  dtaProject Overview
 
 This project focuses on analyzing cosmetics and beauty product reviews to build text processing pipelines and classification models using natural language processing techniques.
 
@@ -19,18 +19,21 @@ This project focuses on analyzing cosmetics and beauty product reviews to build 
 ## Core Tasks
 
 ### Task 1: Basic Text Pre-processing
+
 - Extract information about reviews and perform preprocessing
 - Tokenize, clean text (lowercase, remove punctuation), remove stopwords
 - Remove words with length < 2 and words appearing only once
 - Build vocabulary and save as `vocab.txt`
 
 ### Task 2: Feature Representations
+
 - Generate different feature representations for reviews:
   - **Bag-of-words model**: Count vectors based on vocabulary from Task 1
   - **Word embeddings**: Using FastText, GoogleNews300, or Word2Vec
   - **TF-IDF**: Weighted and unweighted vector representations
 
 ### Task 3: Classification
+
 - Build ML models to predict purchasing behavior (`is_a_buyer` field)
 - Compare different feature representations and models
 - Conduct experiments with cross-validation
@@ -39,6 +42,7 @@ This project focuses on analyzing cosmetics and beauty product reviews to build 
 ## Data Schema
 
 The main dataset (`cosmetics_beauty_products_reviews.csv`) contains:
+
 - `product_id`, `brand_name`, `review_id`, `review_title`, `review_text`
 - `author`, `review_date`, `review_rating`, `is_a_buyer` (target variable)
 - `product_title`, `price`, `avg_product_rating`, `product_rating_count`
@@ -53,6 +57,7 @@ The main dataset (`cosmetics_beauty_products_reviews.csv`) contains:
 ## Output Format Requirements
 
 All output files must follow exact specifications:
+
 - **vocab.txt**: `word_string:word_integer:index_value` (one per line)
 - **Vector files**: Sparse format with review indices and feature representations
 - Files must be generated from code and match expected format exactly
@@ -77,3 +82,4 @@ All output files must follow exact specifications:
 - Stopwords are provided in `stopwords_en.txt`
 - Template notebooks provide structure but need complete implementation
 - Focus on following NLP best practices and clear documentation
+
